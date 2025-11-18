@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Projeto</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+    <script defer src='js/main.js'></script>
+</head>
+<body>
+    <header>
+        <nav class="nav-bar">
+            <div class="logo">Projeto HBR</div>
+
+            <div class="nav-lists">
+                <ul>
+                    <li><a class="nav-link" href="/index.html">Home</a></li>
+                    <li><a class="nav-link" href="/index.html#historia">História</a></li>
+                    <li><a class="nav-link" href="/desafios.html">Desafios</a></li>
+                    <li><a class="nav-link" href="/solucoes.html">Soluções</a></li>
+                    <li><a class="nav-link" href="/index.html#reflexao">Reflexão</a></li>
+                    <li><a class="nav-link" href="/index.html#Partners">Participantes</a></li>
+                </ul>
+            </div>
+
+            <!-- <div class="nav-actions">
+                <button class="login-btn">Login</button>
+                <button class="signup-btn">Sign Up</button>
+            </div> -->
+<!-- Para telas mobile -->
+            <div class="mobile-icon" onclick="menuShow()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+
+
+        <div class="mobile-menu">
+            <ul>
+                    <li><a class="nav-link" href="/index.html">Home</a></li>
+                    <li><a class="nav-link" href="/index.html#historia">História</a></li>
+                    <li><a class="nav-link" href="/desafios.html">Desafios</a></li>
+                    <li><a class="nav-link" href="/solucoes.html">Soluções</a></li>
+                    <li><a class="nav-link" href="/index.html#reflexao">Reflexão</a></li>
+                    <li><a class="nav-link" href="/index.html#Partners">Participantes</a></li>
+            </ul>
+            <!-- <div class="nav-actions">
+                <button class="login-btn">Login</button>
+                <button class="signup-btn">Sign Up</button>
+            </div> -->
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="home">
+            <div class="home-content">
+                <h1>A Inclusão Feminina como Motor da Inovação (ODS 5 e ODS 9)</h1>
+                <p>A presença feminina na tecnologia é fundamental para o cumprimento da Agenda 2030, especialmente em relação à Igualdade de Gênero (ODS 5) e à Inovação (ODS 9). Quando mulheres são sub-representadas, a tecnologia desenvolvida reflete uma visão limitada, perpetuando vieses e atendendo incompletamente às necessidades de metade da população global. Aumentar a participação e liderança feminina em áreas como Inteligência Artificial, desenvolvimento de software e cibersegurança é, portanto, um imperativo estratégico: mais diversidade leva a soluções mais criativas, éticas e inclusivas, acelerando o desenvolvimento sustentável e garantindo que o futuro digital seja equitativo para todos.</p>
+            </div>
+            <div class="img"> <img class="foto-projeto" src="imgs/Webinar-amico (1).svg" alt="imagem"></div>
+        </section>
+
+        <section id="historia" class="historia">
+            <div class="img">
+                <ul class="timeline">
+                    <li>
+                        <div class="content spot" data-event="event1">
+                            <h3>1843</h3>
+                            <p>Algoritmo de Ada Lovelace</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event2">
+                            <h3>1946</h3>
+                            <p>As mulheres do ENIAC</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event3">
+                            <h3>1969</h3>
+                            <p>Margaret Hamilton e a Apollo 11</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event4">
+                            <h3>2008</h3>
+                            <p>Sheryl Sandberg - Mulher em cargo C-Level</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event5">
+                            <h3>2012</h3>
+                            <p>Reshma Saujani funda o Girls Who Code</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event6">
+                            <h3>2013</h3>
+                            <p>Fei-Fei Li e a Universidade de Stanford</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="content spot" data-event="event7">
+                            <h3>2025</h3>
+                            <p>Ana Helena Ulbrich - Autoridade em IA</p>
+                        </div>
+                    </li>
+                    
+                    
+                </ul>
+            </div>
+            <div class="historia-content">
+                <h1 class="historia-title">História</h1>
+                 <p class="historia-introducao">
+                    Ao longo da história, inúmeras mulheres contribuíram de forma fundamental para o avanço da tecnologia, 
+                    muitas vezes enfrentando desafios e preconceitos em suas áreas. 
+                    Esta linha do tempo destaca algumas dessas pioneiras que abriram caminhos e continuam inspirando novas gerações.
+                </p>
+                <p class="historia-legenda">
+                    <strong>Dica:</strong> passe o cursor sobre os marcos da linha do tempo para conhecer cada uma dessas pioneiras e suas contribuições.
+                </p>
+                <br>
+                <div class="summary-container">
+                    <div class="event-summary" id="event1-summary">
+                        <h2>Algoritmo de Ada Lovelace</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Ada Lovelace.jpg" alt="Retrato pintado de Ada Lovelace"></div>
+                        <p>Entre os anos de 1842 e 1843, Augusta Ada Byron King, Condessa de Lovelace, conhecida como Ada Lovelace,
+                        desenvolveu o primeiro algoritmo matemático desenvolvido especificamente para ser implementado em uma máquina,
+                        a Máquina Diferencial (Analytical Engine) criada pelo britânico Charles Babbage.
+                        </p>
+                        <p>Conhecido como Note G (ou Nota G, em tradução livre), o objetivo do algoritmo era calcular os números de Bernoulli
+                        </p>
+                        <a href="Timeline/AdaLovelace.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event2-summary">
+                        <h2>As mulheres do ENIAC</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/ENIAC Women.jpg" alt="Duas mulheres operando o ENIAC"></div>
+                        <p>As "Mulheres do ENIAC" são um grupo de 6 mulheres que trabalharam na programação do ENIAC, o computador usado pelo exército dos EUA durante a segunda guerra para cálculos de balística.</p>
+                        <p>Na foto, temos duas delsa, Jean Jennings (ou Jean Bartik, à esquerda) e Frances Bilas, on elas estão preparando o computador para o Dia da Demonstração em Fevereiro de 1946.</p>
+                        <p>As outras integrantes da equipe foram  Ruth Lichterman, Marlyn Meltzer, Kay Antonelli e Betty Holberton.
+                        Os esforços dessas mulheres só receberam reconhecimento décadas após suas contribuições, graças aos esforços da historiadora Kathy Kleiman e, em 1997, foram todas inclusas no Hall da Fama da Tecnologia.
+                        </p>
+                        <a href="Timeline/ENIAC.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event3-summary">
+                        <h2>Margaret Hamilton e a Apollo 11</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Margaret Hamilton.jpg" alt="Retrato de Margaret Hamilton"></div>
+                        <p>Margaret Hamilton foi diretora da divisão de Software no Laboratório de Instrumentação do MIT, a qual desenvolveu o programa de voo usado no projeto Apolo 11.</p>
+                        <p>O programa de Hamilton permitiu que o computador reconhecesse uma falha causada por erro humano na lista de comandos a serem excutados pelos astronautas, levando o próprio a executar apenas tarefas prioritárias a partir de um programa de recuperação.</p>
+                        <p>Margaret é reconhecida pela NASA como uma das responsáveis por popularizar o conceito de Engenharia de Software e pelo ex-presidente dos EUA, Barack Obama, com a Presidential Medal of Freedom, graças
+                        à sua atuação no projeto Apolo 11.
+                        </p>
+                        <a href="Timeline/MargaretHamilton.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event4-summary">
+                        <h2>Sheryl Sandberg - Mulher em cargo C-Level</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Sheryl Sandberg.jpg" alt="Retrato de Sheryl Sandberg"></div>
+                        <p>Tendo ocupado o cargo de vice-presidente de vendas da Google até 2007, Sheryl se tornou COO (Chief Operational Officer - Diretora Operacional, em tradução livre) da Meta (ex-Facebook) no ano seguinte.</p>
+                        <p>Embora não atue diretamente como desenvolvimento de novas tecnologias, Sandberg é uma das vozes mais marcantes na luta contra a desigualdade de gênero no mercado de trabalho tanto por estar no mercado de tecnologia quanto por ocupar um cargo de liderança.
+                            
+                        </p>
+                        <a href="Timeline/SherylSandberg.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event5-summary">
+                        <h2>Reshma Saujani funda o Girls Who Code</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Reshma Saujani.jpg" alt="Retrato de Reshma Saujani"></div>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        <a href="Timeline/ReshmaSaujani.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event6-summary">
+                        <h2>Fei-Fei Li e a Universidade de Stanford</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Fei-Fei Li.jpg" alt="Retrato de Fei-Fei Li"></div>
+                        <p>A Dra. Fei-Fei Li é a primeira Professora Sequoia (título de honra por mérito acadêmico) do Departamento de Ciência da Computação da Universidade de Stanford
+                        e cofundadora e codiretora do Instituto de IA Centrada no Ser Humano de Stanford.</p>
+                        <p>Ela atuou como diretora do Laboratório de IA de Stanford de 2013 a 2018.</p>
+                        <p>A Dra. Li foi reconhecida como uma das 100 pessoas mais influentes na área de IA pela revista Time em 2023, como uma das Mulheres na Tecnologia pela revista ELLE (2017),
+                        como uma das Pensadoras Globais de 2015 pela revista Foreign Policy e como uma das "Grandes Imigrantes: O Orgulho da América" ​​em 2016 pela Fundação Carnegie.
+                        </p>
+                        <a href="Timeline/Fei-FeiLi.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+                    <div class="event-summary" id="event7-summary">
+                        <h2>Ana Helena Ulbrich - Autoridade em IA</h2>
+                        <div class="pic-placeholder"><img class="imgThumb" src="imgs/Ana Helena Ulbrich.png" alt="Retrato de Ana Helena Ulbrich"></div>
+                        <p>Ana Helena foi reconhecida pela revista americana Time por ter criado a NoHarm, ferramenta que desenvolveu junto com o irmão para resolver um problema do sistema de saúde brasileiro: reduzir o número de erros em prescrições médicas.</p>
+                            <p>A NoHarm é uma plataforma de gerenciamento de receitas e medicamentos de código aberto que usa IA para avaliar e fazer um ranqueamento das prescrições mais críticas a fim de ajudar farmacêuticos a organizar seu trabalho,
+                            reduzindo ineficiências na análise de prescrição de medicamentos em hospitais, clínicas e centros de cuidados. 
+                        </p>
+                        <a href="Timeline/AnaHelenaUlbrich.html"><button  class="learn-more-btn">Leia mais</button></a>
+                    </div>
+            </div>
+        </section>
+
+        <section id="desafios" class="desafios">
+            <div class="content-des">
+                <h1>Desafios da mulher na área da tecnologia: Luta pela igualdade</h1>
+                <p>As mulheres na tecnologia ainda enfrentam barreiras significativas, desde a falta de representatividade até diferenças salariais e ambientes pouco acolhedores. Esses desafios impactam diretamente sua permanência e crescimento no setor. Entender essa realidade é essencial para promover mudanças que tornem a área mais inclusiva e igualitária.</p>
+                <a href="desafios.html"><button  class="learn-more-btn">Leia mais</button></a>
+            </div>
+            <div class="img"> <img class="foto-projeto" src="imgs/Website Creator-amico.svg" alt="imagem"></div>
+            
+        </section>
+
+        <section id="solutions" class="solutions">
+            <div class="img"> <img class="foto-projeto" src="imgs/Team goals-pana (1).svg" alt="imagem"></div>
+            <div class="content-solutions">
+                <h1>Soluções para quebrar barreiras da desigualdade de gênero</h1>
+                <p>Ampliar a participação feminina na tecnologia exige ações práticas e políticas que promovam inclusão, apoio e oportunidades reais de crescimento. Investir em educação, mentoria e ambientes mais igualitários é essencial para reduzir desigualdades históricas. Com iniciativas bem estruturadas, é possível construir um setor mais diverso, inovador e representativo.</p>
+                <a href="solucoes.html"><button  class="learn-more-btn">Leia mais</button></a>
+            </div>
+            
+        </section>
+
+        <section id="reflexao" class="reflexao">
+            <div class="content-reflexao">
+                <h1>Reflexão</h1>
+                <p> A presença feminina na tecnologia vai muito além de uma pauta de inclusão, ela representa uma oportunidade real de transformar a forma como pensamos, criamos e solucionamos problemas no mundo digital. Quando mulheres ocupam espaços que historicamente lhes foram negados, novas referências surgem, novas formas de pensar se expandem e a inovação se torna mais rica e diversa. Reconhecer essas contribuições é compreender que a tecnologia ganha em qualidade, sensibilidade e alcance quando mais vozes são ouvidas, especialmente aquelas que foram silenciadas ao longo do tempo.
+
+                </p> 
+                <p>Ainda assim, os desafios permanecem visíveis: desigualdade de acesso, falta de representatividade, barreiras estruturais e emocionais que limitam o avanço feminino no setor. Refletir sobre esse cenário é compreender que a mudança não acontece sozinha, ela exige ações, políticas e uma cultura que valorize a pluralidade. Ao promover ambientes inclusivos, incentivamos não apenas a participação das mulheres, mas também a construção de um futuro mais justo, inovador e verdadeiramente representativo.
+                </p>
+            </div>
+        </section>
+
+
+        <section id="Partners" class="participantes">
+            <h1 class="inside-card">Participantes</h1>
+            <div class="content-cards inside-partners">
+                <div class="card inside-card">
+                    <img src="imgs/partner3.jpeg" alt="Jéssica Martins">
+                    <h2><a href="https://github.com/MartinsJessica" target="_blank" text="Mais Informações">Jéssica Martins</a></h2>
+                </div>
+                <div class="card inside-card">
+                    <img src="imgs/partner4.jpeg" alt="Raquel Freire">
+                    <h2><a href="https://github.com/raquelbbfs" target="_blank" text="Mais Informações">Raquel Freire</a></h2>
+                </div>
+                <div class="card inside-card">
+                    <img src="imgs/partner1.jpeg" alt="Stéfano Ferrari">
+                    <h2><a href="https://github.com/StefanoRCFerrari" target="_blank" text="Mais Informações">Stéfano Ferrari</a></h2>
+                </div>
+                <div class="card inside-card">
+                    <img src="imgs/partner5.jpeg" alt="Felipe Farias">
+                    <h2><a href="https://github.com/FelipeFari4s" target="_blank" text="Mais Informações">Felipe Farias</a></h2>
+                </div>
+                <div class="card inside-card">
+                    <img src="imgs/partner2.jpeg" alt="Luiz Felipe Silva">
+                    <h2><a href="https://github.com/goaheadbmx" target="_blank" text="Mais Informações">Luiz Felipe Silva</a></h2>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Projeto</h3>
+                <p>Site desenvolvido com base nos Objetivos de Desenvolvimento Sustentável 5 e 8 da ONU, promovendo a igualdade de gênero e o empoderamento feminino no campo da tecnologia.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/index.html#historia">História</a></li>
+                    <li><a href="/desafios.html">Desafios</a></li>
+                    <li><a href="/solucoes.html">Soluções</a></li>
+                    <li><a href="/index.html#reflexao">Reflexão</a></li>
+                    <li><a href="/index.html#Partners">Participantes</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p>Email: contato@projeto.com</p>
+                <p>Telefone: (11) 1234-5678</p>
+                <p>Endereço: IFSP Câmpus Campinas - R. Heitor Lacerda Guedes, 1000 - Cidade Satélite Íris, Campinas - SP, 13059-581</p>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <ul class="social-links">
+                    <li><a href="#" target="_blank">Facebook</a></li>
+                    <li><a href="#" target="_blank">Twitter</a></li>
+                    <li><a href="#" target="_blank">Instagram</a></li>
+                    <li><a href="#" target="_blank">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Projeto. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
